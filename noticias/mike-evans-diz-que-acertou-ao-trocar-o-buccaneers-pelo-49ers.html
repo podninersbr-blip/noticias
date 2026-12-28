@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>Mike Evans diz que acertou ao trocar o Buccaneers pelo 49ers: &quot;Tomei a decisão certa&quot; · Podniners</title>
 <meta name="description" content="O wide receiver contou que a saída de Brandon Aiyuk e a cultura do time pesaram na escolha. Contra os Giants, pegou 4 passes para 54 jardas.">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Mike Evans diz que acertou ao trocar o Buccaneers pelo 49ers: \"Tomei a decisão certa\"", "description": "O wide receiver contou que a saída de Brandon Aiyuk e a cultura do time pesaram na escolha. Contra os Giants, pegou 4 passes para 54 jardas.", "datePublished": "2026-12-07T20:36:36+00:00", "dateModified": "2026-12-07T20:36:36+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/mike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html", "image": ["https://podniners.com.br/noticias/mike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-07T20:36:36+00:00">7 de dezembro de 2026, 17h36</time></span><span>2 min de leitura</span></div>
     <div class="corpo"><p class="lide">Mike Evans não tem dúvida de que fez a escolha certa ao deixar o Tampa Bay Buccaneers para jogar no 49ers. Depois da vitória por 33 a 23 sobre o New York Giants, no domingo, 6 de dezembro, no MetLife Stadium, o wide receiver disse à NBC Sports Bay Area que está feliz com a mudança no fim da carreira e explicou por que o time de Kyle Shanahan foi o destino.</p><h2>&quot;Foi muito difícil sair de Tampa&quot;</h2><p>Evans passou 12 temporadas no Buccaneers, time que o escolheu na 7ª posição do Draft de 2014 e com o qual ganhou o Super Bowl da temporada 2020. Mesmo assim, ele diz que não se arrepende da troca de ares. &quot;Estou muito feliz por ter feito isso no fim da carreira. Foi muito difícil sair de Tampa, mas tomei a decisão certa&quot;, contou o recebedor, seis vezes selecionado para o Pro Bowl. &quot;Eu queria viver algo assim.&quot;</p><h2>A cultura que ele via do outro lado</h2><p>Segundo Evans, o que o atraiu foi algo que ele percebia nos jogos contra o 49ers desde 2019. &quot;Primeiro, tem o nível dos jogadores, mas também a humildade de todo mundo. O quanto todo mundo é comprometido, o quanto todo mundo comprou a ideia&quot;, disse. &quot;A cultura aqui é diferente.&quot; Ainda segundo a NBC Sports Bay Area, George Kittle teve papel na chegada: o tight end ficou conhecido por recrutar Evans publicamente para vir jogar em San Francisco.</p><h2>O lugar de Aiyuk e o técnico novo em Tampa</h2><p>Evans também falou abertamente sobre o momento do elenco quando decidiu assinar. O 49ers vinha de uma separação pública com Brandon Aiyuk, até então o principal recebedor do time. &quot;Encaixou perfeitamente. O Aiyuk estava com problemas com o time, e ele era o número 1. Achei que eles precisavam de um número 1, e eu sou um número 1&quot;, explicou. Ele lembrou ainda que o Buccaneers ia trocar de coordenador ofensivo. &quot;Então por que não ir para o melhor que já fez isso, num time cheio de caras que eu já conheço e respeito?&quot;</p><h2>O que ele mudou no ataque</h2><p>Segundo a NBC Sports Bay Area, por ser um X receiver de verdade, Evans mudou o que Shanahan pode montar no ataque, e o tamanho dele dá a Brock Purdy um alvo livre mesmo contra os melhores marcadores da liga. Contra os Giants, ele pegou 4 dos 6 passes lançados para ele, somando 54 jardas, na vitória que deixou o 49ers com 11 vitórias e 1 derrota. &quot;De longe dava para ver que eles tinham bons resultados, não importava quem estivesse em campo. Sinceramente, estou feliz com essa escolha&quot;, disse Evans. O próximo jogo é no domingo, 13 de dezembro, contra o Los Angeles Rams, no Levi&#x27;s Stadium.</p></div>
     <div class="nums"><div><b>12</b><span>temporadas de Mike Evans no Tampa Bay Buccaneers</span></div><div><b>4</b><span>passes pegos por Evans contra os Giants, em 6 lançados para ele</span></div><div><b>54</b><span>jardas de Evans na vitória por 33 a 23</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/mike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" data-titulo="Mike Evans diz que acertou ao trocar o Buccaneers pelo 49ers: &quot;Tomei a decisão certa&quot;" data-fina="O wide receiver contou que a saída de Brandon Aiyuk e a cultura do time pesaram na escolha. Contra os Giants, pegou 4 passes para 54 jardas." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="7 de dezembro de 2026, 17h36"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Mike%20Evans%20diz%20que%20acertou%20ao%20trocar%20o%20Buccaneers%20pelo%2049ers%3A%20%22Tomei%20a%20decis%C3%A3o%20certa%22%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Mike%20Evans%20diz%20que%20acertou%20ao%20trocar%20o%20Buccaneers%20pelo%2049ers%3A%20%22Tomei%20a%20decis%C3%A3o%20certa%22&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Mike%20Evans%20diz%20que%20acertou%20ao%20trocar%20o%20Buccaneers%20pelo%2049ers%3A%20%22Tomei%20a%20decis%C3%A3o%20certa%22%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/mike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" data-titulo="Mike Evans diz que acertou ao trocar o Buccaneers pelo 49ers: &quot;Tomei a decisão certa&quot;" data-fina="O wide receiver contou que a saída de Brandon Aiyuk e a cultura do time pesaram na escolha. Contra os Giants, pegou 4 passes para 54 jardas." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="7 de dezembro de 2026, 17h36"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Mike%20Evans%20diz%20que%20acertou%20ao%20trocar%20o%20Buccaneers%20pelo%2049ers%3A%20%22Tomei%20a%20decis%C3%A3o%20certa%22%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Mike%20Evans%20diz%20que%20acertou%20ao%20trocar%20o%20Buccaneers%20pelo%2049ers%3A%20%22Tomei%20a%20decis%C3%A3o%20certa%22&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Mike%20Evans%20diz%20que%20acertou%20ao%20trocar%20o%20Buccaneers%20pelo%2049ers%3A%20%22Tomei%20a%20decis%C3%A3o%20certa%22%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fmike-evans-diz-que-acertou-ao-trocar-o-buccaneers-pelo-49ers.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li><a href="https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/mike-evans-right-call-join/1986302/" target="_blank" rel="noopener nofollow">NBC Sports Bay Area (Jennifer Lee Chan)</a></li></ul></div>
     
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/shanahan-atualiza-lesoes-de-evans-e-samuel-e-avalia-descanso-de-vetera.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Evans, Samuel, Lenoir e Puni são vetados no 49ers para enfrentar os Chiefs</b><small>23 de dezembro de 2026, 18h40</small></a></li><li><a href="noticias/purdy-e-evans-destacam-entrosamento-e-revelam-surpresas-mutuas-no-49er.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Purdy e Evans destacam entrosamento e revelam surpresas mútuas no 49ers</b><small>20 de dezembro de 2026, 21h40</small></a></li><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

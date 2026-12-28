@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>49ers promove Brandin Cooks ao elenco principal e anuncia reforços no practice squad · Podniners</title>
 <meta name="description" content="San Francisco coloca C.J. West na lista de lesionados e fecha com Milo Eifler e Timmy Horne">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "49ers promove Brandin Cooks ao elenco principal e anuncia reforços no practice squad", "description": "San Francisco coloca C.J. West na lista de lesionados e fecha com Milo Eifler e Timmy Horne", "datePublished": "2026-12-09T20:40:25+00:00", "dateModified": "2026-12-09T20:40:25+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html", "image": ["https://podniners.com.br/noticias/49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-09T20:40:25+00:00">9 de dezembro de 2026, 17h40</time></span><span>2 min de leitura</span></div>
     <div class="corpo"><p class="lide">O San Francisco 49ers anunciou nesta quarta-feira, 9 de dezembro, a promoção do wide receiver Brandin Cooks para o elenco ativo de 53 jogadores. Para abrir a vaga necessária no elenco principal, o clube colocou o defensive lineman C.J. West na injured reserve (lista de lesionados). A franquia também oficializou novidades na composição do seu practice squad.</p><h2>O retorno de Brandin Cooks</h2><p>Cooks, de 33 anos, ganha nova oportunidade no elenco principal da equipe californiana na temporada de 2026. O veterano recebedor disputou cinco jogos pelo time este ano, dois como titular, acumulando cinco recepções para 58 jardas e um touchdown antes de ser dispensado em 21 de novembro e reassinar com o elenco de treino quatro dias depois. Selecionado na primeira rodada do Draft de 2014 pelo New Orleans Saints, ele soma 178 partidas na NFL, com 739 recepções, 9.869 jardas e 61 touchdowns aéreos ao longo de 13 anos de carreira.</p><h2>Mudanças no practice squad</h2><p>Além de promover o recebedor veterano, a diretoria anunciou as chegadas do linebacker Milo Eifler e do defensive lineman Timmy Horne para o elenco de treinamentos. Eifler, de 28 anos, já havia passado pelo 49ers no início do ano e registra 17 jogos na carreira. Já Horne, de 29 anos, tem 27 confrontos na NFL e disputou seis partidas pelo Tennessee Titans nesta temporada regular, registrando 13 tackles. Para abrir espaço aos dois recém-chegados, a diretoria rescindiu o contrato do cornerback Brandon Codrington, que estava no practice squad desde setembro.</p><h2>Vaga na defesa e foco na tabela</h2><p>A movimentação que possibilitou a promoção de Cooks foi a transferência formal de West para a lista de lesionados. Como o site já noticiou, o defensive lineman sofreu uma lesão no joelho contra o New York Giants, não precisou de cirurgia, mas deve ficar afastado entre três e quatro semanas. Líder com campanha de 11 vitórias e uma derrota em 2026 após vencer em Nova York por 33 a 23, o 49ers volta a jogar no próximo domingo, 13 de dezembro, diante do Los Angeles Rams no Levi&#x27;s Stadium.</p></div>
     <div class="nums"><div><b>739</b><span>recepções de Brandin Cooks na carreira na NFL</span></div><div><b>61</b><span>touchdowns recebidos por Cooks na carreira</span></div><div><b>11-1</b><span>campanha do 49ers na temporada de 2026</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" data-titulo="49ers promove Brandin Cooks ao elenco principal e anuncia reforços no practice squad" data-fina="San Francisco coloca C.J. West na lista de lesionados e fecha com Milo Eifler e Timmy Horne" data-selo="CONFIRMADO" data-selo-nome="Confirmado" data-autor="" data-data="9 de dezembro de 2026, 17h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=49ers%20promove%20Brandin%20Cooks%20ao%20elenco%20principal%20e%20anuncia%20refor%C3%A7os%20no%20practice%20squad%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=49ers%20promove%20Brandin%20Cooks%20ao%20elenco%20principal%20e%20anuncia%20refor%C3%A7os%20no%20practice%20squad&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=49ers%20promove%20Brandin%20Cooks%20ao%20elenco%20principal%20e%20anuncia%20refor%C3%A7os%20no%20practice%20squad%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" data-titulo="49ers promove Brandin Cooks ao elenco principal e anuncia reforços no practice squad" data-fina="San Francisco coloca C.J. West na lista de lesionados e fecha com Milo Eifler e Timmy Horne" data-selo="CONFIRMADO" data-selo-nome="Confirmado" data-autor="" data-data="9 de dezembro de 2026, 17h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=49ers%20promove%20Brandin%20Cooks%20ao%20elenco%20principal%20e%20anuncia%20refor%C3%A7os%20no%20practice%20squad%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=49ers%20promove%20Brandin%20Cooks%20ao%20elenco%20principal%20e%20anuncia%20refor%C3%A7os%20no%20practice%20squad&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=49ers%20promove%20Brandin%20Cooks%20ao%20elenco%20principal%20e%20anuncia%20refor%C3%A7os%20no%20practice%20squad%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-promove-brandin-cooks-ao-elenco-principal-e-anuncia-reforcos-no.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.49ers.com/news/49ers-promote-wr-cooks-to-active-roster-sign-lb-eifler-and-other-moves" target="_blank" rel="noopener nofollow">49ers.com</a></li></ul></div>
     
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li><li><a href="noticias/dre-greenlaw-e-fred-warner-sao-liberados-no-49ers-contra-os-chiefs-vej.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Dre Greenlaw e Fred Warner são liberados no 49ers contra os Chiefs; veja os inativos</b><small>27 de dezembro de 2026, 17h40</small></a></li><li><a href="noticias/shanahan-defende-decisao-no-relogio-antes-do-intervalo-em-derrota-do-4.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Shanahan defende decisão no relógio antes do intervalo em derrota do 49ers</b><small>28 de dezembro de 2026, 10h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

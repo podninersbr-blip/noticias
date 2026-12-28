@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>Trent Williams descarta ser imbatível e lembra derrota ao Falcons após vitória sobre Rams · Podniners</title>
 <meta name="description" content="Left tackle alerta que qualquer time pode vencer e destaca próximo confronto contra Chargers">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Trent Williams descarta ser imbatível e lembra derrota ao Falcons após vitória sobre Rams", "description": "Left tackle alerta que qualquer time pode vencer e destaca próximo confronto contra Chargers", "datePublished": "2026-12-14T16:40:23+00:00", "dateModified": "2026-12-15T03:40:23+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/trent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html", "image": ["https://podniners.com.br/noticias/trent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-14T16:40:23+00:00">14 de dezembro de 2026, 13h40</time> · <span>atualizada em 15 de dezembro de 2026, 0h40</span></span><span>1 min de leitura</span></div>
     <div class="corpo"><p class="lide">O left tackle Trent Williams afirmou que o San Francisco 49ers não é imbatível, mesmo após a vitória por 27 a 12 sobre o Los Angeles Rams no domingo, 13 de dezembro, segundo a NBC Sports Bay Area.</p><h2>A declaração de Williams</h2><p>Trent Williams, left tackle veterano, disse que o 49ers não pode se considerar imbatível, mesmo depois de garantir o título da NFC Oeste com a vitória de 27 a 12 sobre o Los Angeles Rams no domingo, 13 de dezembro. O jogador lembrou a única derrota da temporada, ao Atlanta Falcons, e advertiu que, se a equipe não cuidar de cada detalhe, qualquer adversário pode vencê‑la. A declaração foi publicada pela NBC Sports Bay Area.</p><h2>O contexto da temporada</h2><p>Com a vitória, o 49ers chegou a 12 vitórias e 1 derrota, liderando a conferência NFC. O triunfo também assegurou a conquista da divisão Oeste, colocando a equipe um jogo à frente do Chicago Bears na briga pela primeira semente dos playoffs. Embora ainda não tenha garantido a posição, a vantagem de um jogo oferece ao clube maior margem para assegurar o bye de primeira rodada e o mando de campo em casa, caso mantenha o desempenho.</p><h2>Próximo desafio</h2><p>Na quinta‑feira, 17 de dezembro, o 49ers enfrenta o Los Angeles Chargers em Thursday Night Football, no SoFi Stadium, como partida da semana 15. O calendário apertado exige que o time mantenha a mesma mentalidade de foco e execução que tem mostrado nas últimas semanas. Williams ressaltou que a preparação deve ser como se fosse contra os campeões do Super Bowl, para que a equipe continue na busca pelo topo da NFC até o final da temporada regular.</p></div>
     <div class="nums"><div><b>12-1</b><span>campanha do 49ers na temporada regular</span></div><div><b>27 x 12</b><span>placar da vitória sobre o Los Angeles Rams</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/trent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" data-titulo="Trent Williams descarta ser imbatível e lembra derrota ao Falcons após vitória sobre Rams" data-fina="Left tackle alerta que qualquer time pode vencer e destaca próximo confronto contra Chargers" data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="14 de dezembro de 2026, 13h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Trent%20Williams%20descarta%20ser%20imbat%C3%ADvel%20e%20lembra%20derrota%20ao%20Falcons%20ap%C3%B3s%20vit%C3%B3ria%20sobre%20Rams%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Trent%20Williams%20descarta%20ser%20imbat%C3%ADvel%20e%20lembra%20derrota%20ao%20Falcons%20ap%C3%B3s%20vit%C3%B3ria%20sobre%20Rams&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Trent%20Williams%20descarta%20ser%20imbat%C3%ADvel%20e%20lembra%20derrota%20ao%20Falcons%20ap%C3%B3s%20vit%C3%B3ria%20sobre%20Rams%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/trent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" data-titulo="Trent Williams descarta ser imbatível e lembra derrota ao Falcons após vitória sobre Rams" data-fina="Left tackle alerta que qualquer time pode vencer e destaca próximo confronto contra Chargers" data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="14 de dezembro de 2026, 13h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Trent%20Williams%20descarta%20ser%20imbat%C3%ADvel%20e%20lembra%20derrota%20ao%20Falcons%20ap%C3%B3s%20vit%C3%B3ria%20sobre%20Rams%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Trent%20Williams%20descarta%20ser%20imbat%C3%ADvel%20e%20lembra%20derrota%20ao%20Falcons%20ap%C3%B3s%20vit%C3%B3ria%20sobre%20Rams&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Trent%20Williams%20descarta%20ser%20imbat%C3%ADvel%20e%20lembra%20derrota%20ao%20Falcons%20ap%C3%B3s%20vit%C3%B3ria%20sobre%20Rams%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Ftrent-williams-descarta-favoritismo-absoluto-no-49ers-apos-titulo-de-d.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/trent-williams-nfc-west-atlanta-falcons-loss/1988580/" target="_blank" rel="noopener nofollow">NBC Sports Bay Area &amp; California</a></li><li><a href="https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trent-williams-were-not-unstoppable-we-have-to-be-on-point-every-week" target="_blank" rel="noopener nofollow">ProFootballTalk (Josh Alper)</a></li></ul></div>
     <div class="hist"><h3>Atualizações</h3><ul><li><b>15/12/2026 · 0h40:</b> Inclui citação completa de Williams, corrige referência ao jornalista inexistente e ajusta informação sobre a semente da NFC</li></ul></div>
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/shanahan-defende-decisao-no-relogio-antes-do-intervalo-em-derrota-do-4.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Shanahan defende decisão no relógio antes do intervalo em derrota do 49ers</b><small>28 de dezembro de 2026, 10h40</small></a></li><li><a href="noticias/shanahan-e-jogadores-do-49ers-criticam-arbitragem-apos-derrota-para-os.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Bosa classifica derrota do 49ers para os Chiefs como choque de realidade</b><small>28 de dezembro de 2026, 1h40</small></a></li><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

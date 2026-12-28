@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>49ers adia retorno de De&#x27;Zhaun Stribling e tem seis ausências no treino de quarta-feira · Podniners</title>
 <meta name="description" content="Calouro teve dores no tornozelo após testes e janela de treinos só deve ser aberta na próxima semana.">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "49ers adia retorno de De'Zhaun Stribling e tem seis ausências no treino de quarta-feira", "description": "Calouro teve dores no tornozelo após testes e janela de treinos só deve ser aberta na próxima semana.", "datePublished": "2026-12-19T13:40:27+00:00", "dateModified": "2026-12-23T20:40:27+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/de-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html", "image": ["https://podniners.com.br/noticias/de-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-19T13:40:27+00:00">19 de dezembro de 2026, 10h40</time> · <span>atualizada em 23 de dezembro de 2026, 17h40</span></span><span>2 min de leitura</span></div>
     <div class="corpo"><p class="lide">O San Francisco 49ers adiou a abertura da janela de treinos do wide receiver calouro De&#x27;Zhaun Stribling para a próxima semana, segundo confirmou o técnico Kyle Shanahan nesta quarta-feira (23). Além da ausência do recebedor na atividade, a equipe não contou com seis jogadores no primeiro treino preparatório para o duelo contra o Kansas City Chiefs.</p><h2>O adiamento de Stribling</h2><p>Stribling realizou avaliações físicas no fim de semana para medir a recuperação da cirurgia no tornozelo sofrida na semana 1. Shanahan explicou que o recebedor foi exigido nos testes e apresentou um nível de dor acima do tolerado pelo protocolo médico do clube. Com isso, o processo foi pausado por mais uma semana para evitar complicações antes de abrir a janela de 21 dias na lista de lesionados.</p><h2>Titulares fora do treino</h2><p>No campo, seis atletas não participaram dos trabalhos da quarta-feira. Os wide receivers Mike Evans (tendão de Aquiles) e Deebo Samuel (ombro) ficaram fora. Evans sentiu dores na perna esquerda no jogo contra o Los Angeles Chargers e lida com tendinite bilateral, enquanto Samuel voltou a agravar a lesão no ombro. O linebacker Fred Warner também não treinou após torcer o tornozelo na última partida. O cornerback Deommodore Lenoir (joelho), o guard Dominick Puni (joelho) e o linebacker Dre Greenlaw (pescoço) completaram a lista de ausências.</p><h2>Participação limitada e próximo compromisso</h2><p>Três jogadores treinaram de forma limitada na quarta-feira: o cornerback Upton Stout (ombro), o running back Isaac Guerendo (peitoral) e o safety Siran Neal (joelho e pé). O San Francisco 49ers volta a campo no domingo, 27 de dezembro, quando visita o Kansas City Chiefs no GEHA Field at Arrowhead Stadium, às 16h25 no horário da costa leste dos Estados Unidos, pela semana 16 da NFL.</p></div>
     <div class="nums"><div><b>21</b><span>dias na janela de treinos da injured reserve</span></div><div><b>6</b><span>jogadores fora do treino de quarta-feira</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/de-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" data-titulo="49ers adia retorno de De&#x27;Zhaun Stribling e tem seis ausências no treino de quarta-feira" data-fina="Calouro teve dores no tornozelo após testes e janela de treinos só deve ser aberta na próxima semana." data-selo="CONFIRMADO" data-selo-nome="Confirmado" data-autor="" data-data="19 de dezembro de 2026, 10h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=49ers%20adia%20retorno%20de%20De%27Zhaun%20Stribling%20e%20tem%20seis%20aus%C3%AAncias%20no%20treino%20de%20quarta-feira%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=49ers%20adia%20retorno%20de%20De%27Zhaun%20Stribling%20e%20tem%20seis%20aus%C3%AAncias%20no%20treino%20de%20quarta-feira&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=49ers%20adia%20retorno%20de%20De%27Zhaun%20Stribling%20e%20tem%20seis%20aus%C3%AAncias%20no%20treino%20de%20quarta-feira%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/de-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" data-titulo="49ers adia retorno de De&#x27;Zhaun Stribling e tem seis ausências no treino de quarta-feira" data-fina="Calouro teve dores no tornozelo após testes e janela de treinos só deve ser aberta na próxima semana." data-selo="CONFIRMADO" data-selo-nome="Confirmado" data-autor="" data-data="19 de dezembro de 2026, 10h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=49ers%20adia%20retorno%20de%20De%27Zhaun%20Stribling%20e%20tem%20seis%20aus%C3%AAncias%20no%20treino%20de%20quarta-feira%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=49ers%20adia%20retorno%20de%20De%27Zhaun%20Stribling%20e%20tem%20seis%20aus%C3%AAncias%20no%20treino%20de%20quarta-feira&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=49ers%20adia%20retorno%20de%20De%27Zhaun%20Stribling%20e%20tem%20seis%20aus%C3%AAncias%20no%20treino%20de%20quarta-feira%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fde-zhaun-stribling-fara-testes-no-fim-de-semana-e-pode-voltar-aos-trei.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.ninersnation.com/san-francisco-49ers-injuries/167697/fred-warner-pops-up-on-the-injury-report-dezhaun-stribling-will-have-to-wait-a-week" target="_blank" rel="noopener nofollow">Niners Nation (Kyle Posey)</a></li><li><a href="https://www.si.com/nfl/49ers/onsi/49ers-chiefs-injury-report-not-looking-good-mike-evans" target="_blank" rel="noopener nofollow">Sports Illustrated</a></li><li><a href="https://www.cbssports.com/fantasy/football/news/49ers-dezhaun-stribling-not-practicing-wednesday/" target="_blank" rel="noopener nofollow">CBS Sports</a></li><li><a href="https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-not-practicing-wednesday-654857/" target="_blank" rel="noopener nofollow">CBS Sports</a></li><li><a href="https://www.cbssports.com/fantasy/football/news/49ers-dezhaun-stribling-will-have-workout-this-weekend/" target="_blank" rel="noopener nofollow">CBS Sports</a></li></ul></div>
     <div class="hist"><h3>Atualizações</h3><ul><li><b>23/12/2026 · 17h40:</b> Atualiza com a confirmação do técnico Kyle Shanahan sobre o adiamento do retorno de De&#x27;Zhaun Stribling e as ausências no primeiro treino da semana 16.</li></ul></div>
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/dre-greenlaw-e-fred-warner-sao-liberados-no-49ers-contra-os-chiefs-vej.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Dre Greenlaw e Fred Warner são liberados no 49ers contra os Chiefs; veja os inativos</b><small>27 de dezembro de 2026, 17h40</small></a></li><li><a href="noticias/49ers-veta-isaac-guerendo-contra-os-chiefs-e-ativa-jalen-stroman-do-pr.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>49ers veta Isaac Guerendo contra os Chiefs e ativa Jalen Stroman do practice squad</b><small>26 de dezembro de 2026, 18h40</small></a></li><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

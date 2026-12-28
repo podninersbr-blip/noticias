@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>John Lynch defende candidatura de Fred Warner ao prêmio de Jogador Defensivo do Ano · Podniners</title>
 <meta name="description" content="Gerente geral do 49ers destacou a liderança, a leitura de jogo e a eficiência nos tackles do linebacker.">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "John Lynch defende candidatura de Fred Warner ao prêmio de Jogador Defensivo do Ano", "description": "Gerente geral do 49ers destacou a liderança, a leitura de jogo e a eficiência nos tackles do linebacker.", "datePublished": "2026-12-21T04:40:29+00:00", "dateModified": "2026-12-21T04:40:29+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/john-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html", "image": ["https://podniners.com.br/noticias/john-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-21T04:40:29+00:00">21 de dezembro de 2026, 1h40</time></span><span>2 min de leitura</span></div>
     <div class="corpo"><p class="lide">O gerente geral do San Francisco 49ers, John Lynch, defendeu publicamente a candidatura do linebacker Fred Warner ao prêmio de Jogador Defensivo do Ano da NFL. Em entrevista à NBC Sports Bay Area, o dirigente ressaltou a liderança diária do atleta e a consistência que ele entrega ao sistema defensivo da equipe ao longo da temporada regular.</p><h2>Liderança e intangíveis</h2><p>Lynch iniciou sua avaliação destacando a energia inabalável que o linebacker entrega na rotina diária do clube. Segundo o dirigente, a postura do jogador serve de referência constante tanto para veteranos quanto para novatos ao longo da extensa maratona de jogos da liga. O gerente geral enfatizou que o alto nível de consistência mantido pelo elenco do San Francisco 49ers está diretamente ligado à presença do defensor em campo, cuja dedicação contagia todo o vestiário da franquia.</p><h2>Domínio tático e eficiência em campo</h2><p>Além dos aspectos comportamentais, Lynch ressaltou a capacidade tática do jogador no comando das chamadas defensivas. O dirigente comparou a atuação do linebacker à do quarterback Brock Purdy, destacando como o atleta organiza a defesa e realiza ajustes na linha antes do início de cada jogada. Segundo a avaliação do executivo, essa leitura permite vencer duelos estratégicos contra os principais quarterbacks da liga, mantendo grande rendimento na contenção do jogo corrido e na cobertura de passe.</p><h2>Contexto na premiação e momento do time</h2><p>Outro ponto enfatizado por Lynch foi a habilidade de forçar fumbles com a técnica de arrancar a bola sem comprometer a conclusão do tackle. A conquista do prêmio de Jogador Defensivo do Ano é rara para a posição: os últimos linebackers a vencerem foram T.J. Watt em 2021 e Luke Kuechly em 2013. O 49ers ostenta campanha de 13 vitórias e 1 derrota após superar o Los Angeles Chargers por 31 a 21 na semana 15, e volta a jogar no domingo, 27 de dezembro, contra o Kansas City Chiefs fora de casa.</p></div>
     <div class="nums"><div><b>13-1</b><span>campanha do 49ers na temporada</span></div><div><b>2021</b><span>ano da última conquista do prêmio por um linebacker com T.J. Watt</span></div><div><b>31 a 21</b><span>vitória sobre o Chargers na semana 15</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/john-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" data-titulo="John Lynch defende candidatura de Fred Warner ao prêmio de Jogador Defensivo do Ano" data-fina="Gerente geral do 49ers destacou a liderança, a leitura de jogo e a eficiência nos tackles do linebacker." data-selo="CONFIRMADO" data-selo-nome="Confirmado" data-autor="" data-data="21 de dezembro de 2026, 1h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=John%20Lynch%20defende%20candidatura%20de%20Fred%20Warner%20ao%20pr%C3%AAmio%20de%20Jogador%20Defensivo%20do%20Ano%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=John%20Lynch%20defende%20candidatura%20de%20Fred%20Warner%20ao%20pr%C3%AAmio%20de%20Jogador%20Defensivo%20do%20Ano&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=John%20Lynch%20defende%20candidatura%20de%20Fred%20Warner%20ao%20pr%C3%AAmio%20de%20Jogador%20Defensivo%20do%20Ano%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/john-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" data-titulo="John Lynch defende candidatura de Fred Warner ao prêmio de Jogador Defensivo do Ano" data-fina="Gerente geral do 49ers destacou a liderança, a leitura de jogo e a eficiência nos tackles do linebacker." data-selo="CONFIRMADO" data-selo-nome="Confirmado" data-autor="" data-data="21 de dezembro de 2026, 1h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=John%20Lynch%20defende%20candidatura%20de%20Fred%20Warner%20ao%20pr%C3%AAmio%20de%20Jogador%20Defensivo%20do%20Ano%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=John%20Lynch%20defende%20candidatura%20de%20Fred%20Warner%20ao%20pr%C3%AAmio%20de%20Jogador%20Defensivo%20do%20Ano&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=John%20Lynch%20defende%20candidatura%20de%20Fred%20Warner%20ao%20pr%C3%AAmio%20de%20Jogador%20Defensivo%20do%20Ano%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fjohn-lynch-defende-candidatura-de-fred-warner-ao-premio-de-jogador-def.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.si.com/nfl/49ers/onsi/why-john-lynch-believes-49ers-fred-warner-should-win-defensive-player-year" target="_blank" rel="noopener nofollow">Sports Illustrated</a></li></ul></div>
     
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/john-lynch-alerta-para-perigo-de-kenneth-walker-iii-e-cobra-esforco-co.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>John Lynch alerta para perigo de Kenneth Walker III e cobra esforço coletivo da defesa do 49ers</b><small>25 de dezembro de 2026, 16h40</small></a></li><li><a href="noticias/klay-kubiak-minimiza-interesse-para-tecnico-principal-e-foca-em-duelo.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Klay Kubiak minimiza interesse para técnico principal e foca em duelo do 49ers contra os Chiefs</b><small>24 de dezembro de 2026, 18h40</small></a></li><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

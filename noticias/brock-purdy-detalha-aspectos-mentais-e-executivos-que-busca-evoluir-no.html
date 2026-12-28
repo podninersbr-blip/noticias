@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>Brock Purdy detalha aspectos mentais e executivos que busca evoluir no 49ers · Podniners</title>
 <meta name="description" content="Quarterback destacou a importância de confiar no esquema tático e de manter a precisão nas terceiras descidas.">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Brock Purdy detalha aspectos mentais e executivos que busca evoluir no 49ers", "description": "Quarterback destacou a importância de confiar no esquema tático e de manter a precisão nas terceiras descidas.", "datePublished": "2026-12-15T23:40:25+00:00", "dateModified": "2026-12-15T23:40:25+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/brock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html", "image": ["https://podniners.com.br/noticias/brock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-15T23:40:25+00:00">15 de dezembro de 2026, 20h40</time></span><span>2 min de leitura</span></div>
     <div class="corpo"><p class="lide">O quarterback Brock Purdy revelou em entrevista ao programa &quot;Murph and Markus&quot;, da rádio KNBR, nesta terça-feira (15 de dezembro), que segue focado em aprimorar detalhes mentais e de execução no ataque do San Francisco 49ers. Apesar do retrospecto vitorioso da equipe na temporada, o titular apontou pontos específicos como a confiança no sistema tático, a leitura de progressões e a conversão de terceiras descidas como alvos de evolução diária, segundo reportou a NBC Sports Bay Area.</p><h2>Foco nos detalhes mentais</h2><p>Purdy explicou que o trabalho para evoluir é predominantemente mental no dia a dia da equipe. De acordo com o quarterback, o grande desafio é manter a concentração máxima ao longo de toda a partida sem deixar a atenção aos detalhes cair em jogadas específicas.</p><p>&quot;Trata-se mais da parte mental. Como posso me manter focado durante os quatro quartos e não relaxar nos detalhes em certas jogadas? Apenas para que possamos continuar em campo e permitir que os criadores de jogadas peguem a bola e façam as jogadas&quot;, afirmou Purdy. Ele também ressaltou a importância de não hesitar nas chamadas, confiar na estrutura ofensiva de Kyle Shanahan e avançar pelas leituras de recebedores para sustentar as campanhas.</p><h2>Números e eficiência em alta</h2><p>A busca por ajustes acontece em um momento em que Purdy registra o maior percentual de passes completados da carreira, acertando 71,3% de suas tentativas. O desempenho do ataque do San Francisco 49ers também se reflete em situação de terceira descida, quesito em que a equipe lidera a NFL com 51,7% de conversões na temporada.</p><p>Embora o técnico Kyle Shanahan já tenha elogiado publicamente a postura do quarterback ao longo do ano, classificando sua atuação no comando do ataque como automática, o jogador reiterou que sempre há pequenos detalhes que aparecem e precisam ser corrigidos semana a semana.</p><h2>Reta final de temporada regular</h2><p>O San Francisco 49ers soma 12 vitórias e apenas 1 derrota em 13 jogos disputados na temporada regular, desempenho que já garantiu o título da divisão NFC Oeste. A equipe busca assegurar a primeira colocação geral nos playoffs da NFC para obter a folga na primeira rodada da pós-temporada.</p><p>O próximo compromisso do time acontece nesta quinta-feira, 17 de dezembro, fora de casa contra o Los Angeles Chargers, no SoFi Stadium. O confronto abre a sequência final de quatro partidas do clube antes do início dos playoffs.</p></div>
     <div class="nums"><div><b>71,3%</b><span>de passes completados por Brock Purdy na temporada</span></div><div><b>51,7%</b><span>de conversão do 49ers em terceiras descidas</span></div><div><b>12-1</b><span>campanha do 49ers na temporada de 2026</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/brock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" data-titulo="Brock Purdy detalha aspectos mentais e executivos que busca evoluir no 49ers" data-fina="Quarterback destacou a importância de confiar no esquema tático e de manter a precisão nas terceiras descidas." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="15 de dezembro de 2026, 20h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Brock%20Purdy%20detalha%20aspectos%20mentais%20e%20executivos%20que%20busca%20evoluir%20no%2049ers%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Brock%20Purdy%20detalha%20aspectos%20mentais%20e%20executivos%20que%20busca%20evoluir%20no%2049ers&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Brock%20Purdy%20detalha%20aspectos%20mentais%20e%20executivos%20que%20busca%20evoluir%20no%2049ers%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/brock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" data-titulo="Brock Purdy detalha aspectos mentais e executivos que busca evoluir no 49ers" data-fina="Quarterback destacou a importância de confiar no esquema tático e de manter a precisão nas terceiras descidas." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="15 de dezembro de 2026, 20h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Brock%20Purdy%20detalha%20aspectos%20mentais%20e%20executivos%20que%20busca%20evoluir%20no%2049ers%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Brock%20Purdy%20detalha%20aspectos%20mentais%20e%20executivos%20que%20busca%20evoluir%20no%2049ers&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Brock%20Purdy%20detalha%20aspectos%20mentais%20e%20executivos%20que%20busca%20evoluir%20no%2049ers%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Fbrock-purdy-detalha-aspectos-mentais-e-executivos-que-busca-evoluir-no.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-improve-performance/1988887/" target="_blank" rel="noopener nofollow">NBC Sports Bay Area (Dan Dempster)</a></li><li><a href="https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-improve-performance/1988887/?partner=yahoo" target="_blank" rel="noopener nofollow">NBC Sports Bay Area &amp; California</a></li></ul></div>
     
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/shanahan-defende-decisao-no-relogio-antes-do-intervalo-em-derrota-do-4.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Shanahan defende decisão no relógio antes do intervalo em derrota do 49ers</b><small>28 de dezembro de 2026, 10h40</small></a></li><li><a href="noticias/shanahan-e-jogadores-do-49ers-criticam-arbitragem-apos-derrota-para-os.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Bosa classifica derrota do 49ers para os Chiefs como choque de realidade</b><small>28 de dezembro de 2026, 1h40</small></a></li><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

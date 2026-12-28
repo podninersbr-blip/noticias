@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>Brock Purdy assume responsabilidade por desempenho do ataque do 49ers contra os Chiefs · Podniners</title>
 <meta name="description" content="Quarterback teve duas interceptações e o time de San Francisco não marcou touchdowns na derrota por 20 a 9.">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Brock Purdy assume responsabilidade por desempenho do ataque do 49ers contra os Chiefs", "description": "Quarterback teve duas interceptações e o time de San Francisco não marcou touchdowns na derrota por 20 a 9.", "datePublished": "2026-12-28T00:40:32+00:00", "dateModified": "2026-12-28T19:40:43+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html", "image": ["https://podniners.com.br/noticias/49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-28T00:40:32+00:00">27 de dezembro de 2026, 21h40</time> · <span>atualizada em 28 de dezembro de 2026, 16h40</span></span><span>3 min de leitura</span></div>
     <div class="corpo"><p class="lide">O quarterback Brock Purdy assumiu a responsabilidade pelo fraco desempenho do ataque do San Francisco 49ers na derrota por 20 a 9 para o Kansas City Chiefs, ocorrida no domingo, 27 de dezembro, no GEHA Field at Arrowhead Stadium. Segundo a NBC Sports Bay Area, o jogador admitiu ter falhado na execução de jogadas cruciais durante o confronto válido pela 16ª semana da temporada regular da NFL.</p><h2>Os erros na partida</h2><p>O jogo em Kansas City marcou a primeira partida de Brock Purdy na temporada sem registrar nenhum touchdown passado ou corrido. Além disso, foi a primeira vez que o San Francisco 49ers encerrou um jogo sem anotar um touchdown desde a derrota para o Seattle Seahawks na rodada divisional dos playoffs da NFC da temporada de 2025. Purdy lançou duas interceptações no confronto, igualando sua pior marca no ano, registrada anteriormente apenas na derrota contra o Atlanta Falcons na semana 7.</p><p>Uma das falhas de Purdy ocorreu logo no primeiro quarto, quando o San Francisco 49ers liderava por 3 a 0. Após a defesa conseguir parar o ataque adversário em uma quarta descida, o quarterback tentou um passe longo para o wide receiver DeMarcus Robinson. A bola viajou além do destino e terminou interceptada pelo defensive back Nohl Williams. Purdy afirmou depois do jogo que a jogada foi bem chamada e que o recebedor fez a parte dele, atribuindo o passe mal executado inteiramente a si mesmo.</p><h2>Falhas na linha de meta e jogo terrestre</h2><p>A equipe voltou a desperdiçar uma chance na linha de meta durante o terceiro quarto, quando o 49ers perdia por 13 a 6. Após o linebacker Fred Warner conseguir uma interceptação em campo de ataque, o time avançou até a linha de duas jardas. Na terceira descida, Purdy não completou o passe no end zone para o wide receiver Keenan Allen. Na quarta descida, o quarterback foi pressionado pelo linebacker Drue Tranquill e acabou penalizado por um intentional grounding ao tentar evitar o sack.</p><p>Purdy explicou a decisão na quarta descida afirmando que pretendia lançar a bola para o tight end George Kittle, mas hesitou sob a pressão e tentou fazer uma finta antes de sair da linha. O jogador reconheceu posteriormente que deveria ter dado a oportunidade de recepção para Kittle em vez de sofrer a punição por lançar a bola fora sem recebedor por perto. O 49ers terminou o confronto convertendo apenas três pontos em duas oportunidades dentro da zona de goal-to-go.</p><p>Além dos problemas na tomada de decisão do quarterback, o ataque terrestre de San Francisco não conseguiu produzir. A equipe registrou apenas 37 jardas terrestres durante toda a partida, marcando a menor produção do time no quesito em um jogo desde a semana 11 da temporada de 2019 contra o Arizona Cardinals. Purdy elogiou a atuação da defesa comandada pelo coordenador Steve Spagnuolo e destacou a variedade de blitzes utilizadas pelo adversário ao longo do confronto.</p><h2>O que vem pela frente</h2><p>Apesar do tropeço em Kansas City, o San Francisco 49ers detém uma campanha de 13 vitórias e duas derrotas na temporada regular de 2026. A equipe tentará a reabilitação no próximo domingo, 3 de janeiro de 2027, quando recebe o Philadelphia Eagles no Levi&#x27;s Stadium pela 17ª semana da NFL.</p></div>
     <div class="nums"><div><b>20 a 9</b><span>placar da derrota para o Kansas City Chiefs</span></div><div><b>2</b><span>interceptações lançadas por Brock Purdy na partida</span></div><div><b>37</b><span>jardas terrestres do 49ers, menor marca desde 2019</span></div><div><b>13-2</b><span>campanha do 49ers na temporada regular de 2026</span></div></div>
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" data-titulo="Brock Purdy assume responsabilidade por desempenho do ataque do 49ers contra os Chiefs" data-fina="Quarterback teve duas interceptações e o time de San Francisco não marcou touchdowns na derrota por 20 a 9." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="27 de dezembro de 2026, 21h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Brock%20Purdy%20assume%20responsabilidade%20por%20desempenho%20do%20ataque%20do%2049ers%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Brock%20Purdy%20assume%20responsabilidade%20por%20desempenho%20do%20ataque%20do%2049ers%20contra%20os%20Chiefs&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Brock%20Purdy%20assume%20responsabilidade%20por%20desempenho%20do%20ataque%20do%2049ers%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" data-titulo="Brock Purdy assume responsabilidade por desempenho do ataque do 49ers contra os Chiefs" data-fina="Quarterback teve duas interceptações e o time de San Francisco não marcou touchdowns na derrota por 20 a 9." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="27 de dezembro de 2026, 21h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Brock%20Purdy%20assume%20responsabilidade%20por%20desempenho%20do%20ataque%20do%2049ers%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Brock%20Purdy%20assume%20responsabilidade%20por%20desempenho%20do%20ataque%20do%2049ers%20contra%20os%20Chiefs&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Brock%20Purdy%20assume%20responsabilidade%20por%20desempenho%20do%20ataque%20do%2049ers%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2F49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-shoulders-blame-chiefs/1991494/" target="_blank" rel="noopener nofollow">NBC Sports Bay Area (Dan Dempster)</a></li><li><a href="https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-stifle-49ers-offense-in-20-9-home-win" target="_blank" rel="noopener nofollow">ProFootballTalk (Josh Alper)</a></li><li><a href="https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-loss-analysis-chiefs/1991162/" target="_blank" rel="noopener nofollow">NBC Sports Bay Area (Ali Thanawalla and Matt Maiocco)</a></li><li><a href="https://sfstandard.com/2026/12/27/49ers-chiefs-loss-shanahan-purdy-arrowhead/" target="_blank" rel="noopener nofollow">The San Francisco Standard (Kerry Crowley)</a></li></ul></div>
     <div class="hist"><h3>Atualizações</h3><ul><li><b>28/12/2026 · 16h40:</b> Adiciona declarações de Brock Purdy e detalhes sobre as falhas do ataque na derrota contra o Kansas City Chiefs.</li></ul></div>
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/shanahan-e-jogadores-do-49ers-criticam-arbitragem-apos-derrota-para-os.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Bosa classifica derrota do 49ers para os Chiefs como choque de realidade</b><small>28 de dezembro de 2026, 1h40</small></a></li><li><a href="noticias/lynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Lynch elogia liderança de Purdy no 49ers antes de jogo contra os Chiefs</b><small>26 de dezembro de 2026, 16h40</small></a></li><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>

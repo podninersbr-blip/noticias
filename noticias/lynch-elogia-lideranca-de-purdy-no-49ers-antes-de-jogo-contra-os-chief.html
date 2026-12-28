@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <base href="/">
 <title>Lynch elogia liderança de Purdy no 49ers antes de jogo contra os Chiefs · Podniners</title>
 <meta name="description" content="Gerente geral destaca autenticidade do quarterback e sua capacidade de evoluir os companheiros no ataque.">
@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="estilo.css">
 <style>
 .nt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.nt:has(.mat){grid-template-columns:minmax(0,740px) 300px;justify-content:space-between;gap:40px}
 .nt-lat{display:flex;flex-direction:column;gap:16px}
 .nt-lat .panel{margin:0}
 .nt-lat .avisos{margin:0}
@@ -39,49 +40,58 @@
 .nt-selo.RUMOR{color:var(--muted)}
 .tag{font:600 11px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .nt-topo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:12px}
-.mat h1{font:800 32px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
+.mat h1{font:800 28px/1.15 var(--font);letter-spacing:-.015em;margin:0 0 10px}
 .mat .fina{font-size:18px;line-height:1.45;color:var(--muted);margin:0 0 14px}
 .mat .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
 .mat .meta b{color:var(--ink);font-weight:700}
 .mat .ia{color:var(--redink);font-weight:600}
-.mat .corpo{font-size:16.5px;line-height:1.7}
+.mat .corpo{font-size:18px;line-height:1.65}
 .mat .corpo p{margin:0 0 16px}
 .mat .corpo ul.rel{margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:var(--surface)}
-.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5}
+.mat .corpo ul.rel li{padding:9px 14px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
 .mat .corpo ul.rel li:last-child{border:0}
-.mat .lide{font-size:18px;line-height:1.6}
-.mat h2{font:800 15px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
-.nums div{background:var(--surface);padding:14px 16px}
-.nums b{display:block;font:800 30px/1 var(--font);font-variant-numeric:tabular-nums}
-.nums span{display:block;margin-top:6px;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.mat h2{font:800 16px/1.2 var(--font);text-transform:uppercase;letter-spacing:.02em;margin:26px 0 10px}
+.nums{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.nums div{flex:1 1 130px;background:var(--surface);padding:14px 16px}
+.nums b{display:block;font:800 28px/1 var(--font);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;font-size:13px;line-height:1.35;color:var(--muted)}
 .fontes,.hist{margin:24px 0 0;padding:16px 0 0;border-top:1px solid var(--line);font-size:14px}
 .fontes h3,.hist h3{margin:0 0 10px;font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fontes ul,.hist ul{margin:0;padding-left:18px}.fontes li,.hist li{margin-bottom:6px}
-.leg p{margin:0 0 12px;font-size:13.5px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
+.mat .px{margin:28px 0 0}
+.leia{margin:28px 0 0}
+.leia h2{margin:0 0 12px}
+.leia ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.leia li{display:flex}
+.leia a{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none}
+.leia a:hover{border-color:var(--ink)}
+.leia a:hover b{text-decoration:underline}
+.leia .nt-topo{margin:0}
+.leia b{font:700 16px/1.32 var(--font)}
+.leia small{margin-top:auto;font-size:12px;color:var(--muted)}
+.leg p{margin:0 0 12px;font-size:13px;line-height:1.45}.leg p:last-child{margin:0}.leg .nt-selo{margin-bottom:6px}
 .nt-lista{list-style:none;margin:0;padding:0}
 .nt-lista li{border-bottom:1px solid var(--line)}.nt-lista li:last-child{border:0}
 .nt-lista a{display:block;padding:16px 18px;text-decoration:none}
 .nt-lista a:hover{background:var(--surface-2)}
-.nt-lista b{display:block;font:700 19px/1.25 var(--font);margin:8px 0 6px}
-.nt-lista span.f{display:block;color:var(--muted);font-size:14.5px;line-height:1.45}
-.nt-lista small{display:block;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.nt-lista b{display:block;font:700 18px/1.25 var(--font);margin:8px 0 6px}
+.nt-lista span.f{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.nt-lista small{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
 .nt-f{display:flex;flex-wrap:wrap;gap:8px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .nt-f .chip{min-height:38px}
-.nt-f input{flex:1 1 200px;min-height:38px;font-size:15px}
+.nt-f input{flex:1 1 200px;min-height:38px;font-size:16px}
 .nt-mais{padding:16px 18px;text-align:center;border-top:1px solid var(--line)}
 .vazio{padding:24px 18px;color:var(--muted)}
 .partilha{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 20px}
 .partilha.fim{margin:24px 0 0}
 .partilha>span{font:700 11px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:4px}
-.partilha .btn{min-height:36px;padding:0 12px;font-size:11.5px}
-.partilha .btn.ig{background:var(--red);border-color:var(--red);color:#fff}
-.partilha .btn.ig:hover{background:var(--red-2);border-color:var(--red-2);color:#fff}
-.partilha .ok{font-size:12.5px;color:var(--good);font-weight:600}
+.partilha .btn{min-height:36px;padding:0 12px;font-size:12px}
+.partilha .ok{font-size:13px;color:var(--good);font-weight:600}
 .voltar{display:inline-block;margin-bottom:14px;font-size:13px;color:var(--muted);text-decoration:none}.voltar:hover{color:var(--ink)}
-@media (max-width:1000px){.nt{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mat h1{font-size:25px}.mat .fina{font-size:16px}
-  .mat .corpo{font-size:16px}.mat .lide{font-size:17px}.nt-lista a{padding:14px}.nt-lista b{font-size:17px}}
+@media (max-width:1100px){.nt,.nt:has(.mat){grid-template-columns:minmax(0,1fr)}.mat{max-width:740px}}
+@media (max-width:640px){.leia ul{grid-template-columns:minmax(0,1fr);gap:8px}.leia a{padding:12px 14px}}
+@media (max-width:640px){.mat h1{font-size:22px}.mat .fina{font-size:16px}
+  .mat .corpo{font-size:16px}.nt-lista a{padding:14px}.nt-lista b{font-size:16px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Lynch elogia liderança de Purdy no 49ers antes de jogo contra os Chiefs", "description": "Gerente geral destaca autenticidade do quarterback e sua capacidade de evoluir os companheiros no ataque.", "datePublished": "2026-12-26T19:40:26+00:00", "dateModified": "2026-12-26T19:40:26+00:00", "inLanguage": "pt-BR", "mainEntityOfPage": "https://podniners.com.br/noticias/lynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html", "image": ["https://podniners.com.br/noticias/lynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.png"], "author": {"@type": "Organization", "name": "Redação Podniners", "url": "https://podniners.com.br"}, "publisher": {"@type": "Organization", "name": "Podniners", "logo": {"@type": "ImageObject", "url": "https://podniners.com.br/img/icone-192.png"}}}</script>
 </head>
@@ -101,9 +111,11 @@
     <div class="meta"><span><b>Redação Podniners</b></span><span><time datetime="2026-12-26T19:40:26+00:00">26 de dezembro de 2026, 16h40</time></span><span>2 min de leitura</span></div>
     <div class="corpo"><p class="lide">Em entrevista ao repórter Matt Maiocco, da NBC Sports Bay Area, o gerente geral John Lynch elogiou a liderança e a autenticidade do quarterback Brock Purdy antes do confronto do San Francisco 49ers contra o Kansas City Chiefs. O dirigente destacou a capacidade do jogador de elevar o desempenho dos companheiros em meio aos desfalques no ataque para a partida da semana 16 da NFL.</p><h2>Autenticidade desde o ano de calouro</h2><p>Lynch destacou que o quarterback manteve a mesma postura desde a sua chegada à franquia, conquistando o respeito dos companheiros de equipe no vestiário de forma constante.</p><p>&quot;Primeiro de tudo, ele é autêntico, o que acho muito importante na nossa liga. Você tem que ser você mesmo, e o Brock sempre se manteve fiel a quem é. Quando era calouro, ele entrou no huddle e os caras o respeitaram porque sabem que ele pode ajudá-los a dar o melhor&quot;, afirmou o dirigente.</p><h2>Estilo de liderança sem sobressaltos</h2><p>Segundo o gerente geral, a forma de liderar de Purdy não exige cobranças efusivas com os companheiros, focando na consistência e na execução de sua própria função em campo.</p><p>&quot;Ele não é um cara de gritar com as pessoas. Ele vai cuidar do próprio trabalho, o que é muito, jogando de quarterback pelo Niners. Ele é firme e consistente. Ele faz as pessoas ao seu redor serem melhores. Acho que essa é a maior qualidade de qualquer líder&quot;, declarou Lynch sobre o atleta em sua quinta temporada na NFL.</p><h2>Desfalques no ataque em Kansas City</h2><p>A capacidade de liderança do quarterback ganha relevância para o duelo no GEHA Field at Arrowhead Stadium, já que o setor ofensivo terá desfalques de peso. Os wide receivers Mike Evans e Deebo Samuel foram vetados para o jogo contra o Kansas City Chiefs.</p><p>Mesmo sem duas de suas principais opções de passe disponíveis, Purdy chega à semana 16 como um dos nomes cotados para a disputa do prêmio de MVP da liga, mantendo a confiança da comissão técnica e da diretoria.</p></div>
     
-    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/lynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" data-titulo="Lynch elogia liderança de Purdy no 49ers antes de jogo contra os Chiefs" data-fina="Gerente geral destaca autenticidade do quarterback e sua capacidade de evoluir os companheiros no ataque." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="26 de dezembro de 2026, 16h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn ig" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Lynch%20elogia%20lideran%C3%A7a%20de%20Purdy%20no%2049ers%20antes%20de%20jogo%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Lynch%20elogia%20lideran%C3%A7a%20de%20Purdy%20no%2049ers%20antes%20de%20jogo%20contra%20os%20Chiefs&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Lynch%20elogia%20lideran%C3%A7a%20de%20Purdy%20no%2049ers%20antes%20de%20jogo%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
+    <div class="partilha fim" data-partilha data-url="https://podniners.com.br/noticias/lynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" data-titulo="Lynch elogia liderança de Purdy no 49ers antes de jogo contra os Chiefs" data-fina="Gerente geral destaca autenticidade do quarterback e sua capacidade de evoluir os companheiros no ataque." data-selo="REPORTADO" data-selo-nome="Reportado" data-autor="" data-data="26 de dezembro de 2026, 16h40"><span>Compartilhar</span><button class="btn" type="button" data-pt="nativo" hidden>Enviar</button><button class="btn" type="button" data-pt="story">Instagram</button><a class="btn" href="https://wa.me/?text=Lynch%20elogia%20lideran%C3%A7a%20de%20Purdy%20no%2049ers%20antes%20de%20jogo%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://x.com/intent/post?text=Lynch%20elogia%20lideran%C3%A7a%20de%20Purdy%20no%2049ers%20antes%20de%20jogo%20contra%20os%20Chiefs&amp;url=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://www.threads.net/intent/post?text=Lynch%20elogia%20lideran%C3%A7a%20de%20Purdy%20no%2049ers%20antes%20de%20jogo%20contra%20os%20Chiefs%20https%3A%2F%2Fpodniners.com.br%2Fnoticias%2Flynch-elogia-lideranca-de-purdy-no-49ers-antes-de-jogo-contra-os-chief.html" target="_blank" rel="noopener">Threads</a><button class="btn" type="button" data-pt="copiar">Copiar link</button></div>
     <div class="fontes"><h3>Fontes</h3><ul><li>Ficha do jogo (dados da NFL via nflverse)</li><li><a href="https://www.49erswebzone.com/articles/206525-lynch-49ers-people-around-better/" target="_blank" rel="noopener nofollow">49ers Webzone</a></li></ul></div>
     
+    <a class="px" data-proximo href="confronto.html" hidden></a>
+    <section class="leia" aria-label="Leia também"><h2>Leia também</h2><ul><li><a href="noticias/jauan-jennings-assina-com-o-practice-squad-do-commanders-segundo-repor.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Jauan Jennings assina com o practice squad do Commanders, segundo repórter</b><small>28 de dezembro de 2026, 16h40</small></a></li><li><a href="noticias/49ers-sofrem-com-erros-no-ataque-e-perdem-para-os-chiefs-por-20-a-9.html"><span class="nt-topo"><span class="nt-selo REPORTADO">Reportado</span></span><b>Brock Purdy assume responsabilidade por desempenho do ataque do 49ers contra os Chiefs</b><small>27 de dezembro de 2026, 21h40</small></a></li><li><a href="noticias/shanahan-defende-decisao-no-relogio-antes-do-intervalo-em-derrota-do-4.html"><span class="nt-topo"><span class="nt-selo CONFIRMADO">Confirmado</span></span><b>Shanahan defende decisão no relógio antes do intervalo em derrota do 49ers</b><small>28 de dezembro de 2026, 10h40</small></a></li></ul></section>
   </article>
   <aside class="nt-lat">
   <section class="avisos" data-avisos hidden aria-label="Receba os alertas"></section>
@@ -111,7 +123,7 @@
     <p class="muted small">As notícias sem assinatura são escritas com IA a partir das fontes citadas em cada uma, com checagem automática de cada fato.</p></div></section>
   <section class="panel"><div class="panel-h"><h2>No canal</h2></div><div class="panel-b">
     <p style="margin:0 0 12px;font-size:14px;line-height:1.5">Os episódios do Podniners sobre o 49ers saem no YouTube.</p>
-    <a class="btn verm" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
+    <a class="btn" data-link="youtube" href="#">Inscreva-se no YouTube</a></div></section>
 </aside>
   </div>
 </div>
